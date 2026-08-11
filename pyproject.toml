@@ -40,9 +40,10 @@ dependencies = [
 ]
 
 # Hierdoor kan deze plugin zichzelf terugvinden: pmgithub leest precies dit veld
-# om de repo bij een pakket te zoeken.
+# om de repo bij een pakket te zoeken. Nodig ook, want de repo heet anders dan
+# het pakket — op naam matchen lukt hier dus niet.
 [project.urls]
-Homepage = "https://github.com/jweijdert-eng/aa-pmgithub"
+Homepage = "https://github.com/jweijdert-eng/dl-pmgithub"
 
 [tool.hatch]
 version.path = "pmgithub/__init__.py"

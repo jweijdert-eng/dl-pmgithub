@@ -27,7 +27,7 @@ in je schema: hij doet eerst hetzelfde werk en vult daarna aan.
 ## Installatie
 
 ```bash
-pip install git+https://github.com/jweijdert-eng/aa-pmgithub.git
+pip install git+https://github.com/jweijdert-eng/dl-pmgithub.git
 ```
 
 In `local.py`:
